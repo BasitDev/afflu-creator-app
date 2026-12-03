@@ -1,0 +1,37 @@
+{
+  "kind": "afflu-creator-v07-backup",
+  "version": 1,
+  "status": "installed",
+  "project_root": "/Users/martinamicheli/afflu-creator",
+  "created_at": "2026-11-19T12:51:31.054Z",
+  "files": [
+    {
+      "relative": "src/screens/AffluAuthScreen.tsx",
+      "existed": true,
+      "before_sha256": "4bac69b16a1a94309acd403ed2570c7f884be800bd271bc457861d107ea1f2ea",
+      "before_mode": 420,
+      "installed_sha256": "0140386a699f2f12e550b24354080a7aa682e29e25ba823697919b0f4bcb1af4"
+    },
+    {
+      "relative": "src/screens/BrandWorkspace.tsx",
+      "existed": true,
+      "before_sha256": "7fcb52f44d4a7f5bab544bafdfa76d1b2386108fde974d452ff47ac4b73b1ff4",
+      "before_mode": 420,
+      "installed_sha256": "3daf9f1a699ecdae7b06d0a570ef4ed39ee1ce47ee7d7eb64250e4358cd888ed"
+    },
+    {
+      "relative": "src/screens/CreatorWorkspace.tsx",
+      "existed": true,
+      "before_sha256": "332ce2125434b828f80e24031df0a7e79314912e93ee3150ed3379ace976e8c5",
+      "before_mode": 420,
+      "installed_sha256": "d4a2e2155ee8ad71110125743140be7f0420c2d3fb406695749f4d6177bebc15"
+    },
+    {
+      "relative": "src/screens/FulfillmentPanel.tsx",
+      "existed": false,
+      "before_sha256": null,
+      "before_mode": 420,
+      "installed_sha256": "504a706d7bc3dbf22ca0f629df91b1798c44aa57ea7a0df341949b4ab7419997"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "kind": "afflu-creator-v06-backup",
+  "version": 1,
+  "status": "installed",
+  "project_root": "/Users/martinamicheli/afflu-creator",
+  "created_at": "2026-11-19T12:24:55.045Z",
+  "files": [
+    {
+      "relative": "src/screens/AffluAuthScreen.tsx",
+      "existed": true,
+      "before_sha256": "e039c6020330a13c2315d210a81d2008e5eac2f617095d4458b7c6ad0e484180",
+      "before_mode": 420,
+      "installed_sha256": "4bac69b16a1a94309acd403ed2570c7f884be800bd271bc457861d107ea1f2ea"
+    },
+    {
+      "relative": "src/screens/BrandWorkspace.tsx",
+      "existed": false,
+      "before_sha256": null,
+      "before_mode": 420,
+      "installed_sha256": "7fcb52f44d4a7f5bab544bafdfa76d1b2386108fde974d452ff47ac4b73b1ff4"
+    },
+    {
+      "relative": "src/app/index.tsx",
+      "existed": true,
+      "before_sha256": "5514f826657b8ef8c3aa8dccf9c0144dd892063fe0b62ee16d1ed3eebc081709",
+      "before_mode": 420,
+      "installed_sha256": "badd5fca6152da1bdcc1d7e0a5a5d95e6983e04e4b538a57ba36ff9fea1c5060"
+    }
+  ]
+}

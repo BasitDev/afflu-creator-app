@@ -1,0 +1,58 @@
+{
+  "kind": "afflu-creator-v05-backup",
+  "version": 1,
+  "status": "installed",
+  "project_root": "/Users/martinamicheli/afflu-creator",
+  "created_at": "2026-11-19T11:28:22.448Z",
+  "files": [
+    {
+      "relative": "src/app/login.tsx",
+      "existed": true,
+      "before_sha256": "9f3819bc7eadc8aee59a51df6038f63cfa62d1c70566224f8f55cbf192967756",
+      "before_mode": 420,
+      "installed_sha256": "238921331e6960547bbd1934d9a5510a6b1479fd16933ff5130ea7b92deac45a"
+    },
+    {
+      "relative": "src/lib/afflu-data.ts",
+      "existed": false,
+      "before_sha256": null,
+      "before_mode": 420,
+      "installed_sha256": "2b9216f7a9c64b15ab2ae59f990f310bf62422e954120002b13152c60e078e82"
+    },
+    {
+      "relative": "src/lib/supabase.ts",
+      "existed": true,
+      "before_sha256": "5eff3512d6d0881d7268f52df5fd56bf3e1c8f003e58fb49e59f8594f4e74eaa",
+      "before_mode": 420,
+      "installed_sha256": "e2983552d6ffc286687ad26dc4042254c5e37af9907cc053400df6a41eb4e333"
+    },
+    {
+      "relative": "src/lib/timed-fetch.ts",
+      "existed": false,
+      "before_sha256": null,
+      "before_mode": 420,
+      "installed_sha256": "feaa2035f95ea30da66c7f23ec0786c8a7b4dba03c70aa786723ffac0383bdee"
+    },
+    {
+      "relative": "src/screens/AffluAuthScreen.tsx",
+      "existed": false,
+      "before_sha256": null,
+      "before_mode": 420,
+      "installed_sha256": "e039c6020330a13c2315d210a81d2008e5eac2f617095d4458b7c6ad0e484180"
+    },
+    {
+      "relative": "src/screens/CreatorWorkspace.tsx",
+      "existed": false,
+      "before_sha256": null,
+      "before_mode": 420,
+      "installed_sha256": "332ce2125434b828f80e24031df0a7e79314912e93ee3150ed3379ace976e8c5"
+    },
+    {
+      "relative": "src/app/index.tsx",
+      "existed": true,
+      "before_sha256": "01d45c347987d8a528c7a90877335d98616e726172128cb819d6338bcb97d529",
+      "before_mode": 420,
+      "installed_sha256": "5514f826657b8ef8c3aa8dccf9c0144dd892063fe0b62ee16d1ed3eebc081709"
+    }
+  ]
+}

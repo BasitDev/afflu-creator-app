@@ -1,0 +1,44 @@
+{
+  "kind": "afflu-creator-v08-backup",
+  "version": 1,
+  "status": "installed",
+  "project_root": "/Users/martinamicheli/afflu-creator",
+  "created_at": "2026-11-19T13:45:10.849Z",
+  "files": [
+    {
+      "relative": "src/screens/ApplicantProfile.tsx",
+      "existed": false,
+      "before_sha256": null,
+      "before_mode": 420,
+      "installed_sha256": "1f972bb33f53a3b6dbbdd8cf3762065d1a531f602763befba08e0a432fb754b3"
+    },
+    {
+      "relative": "src/screens/BrandCampaignManager.tsx",
+      "existed": false,
+      "before_sha256": null,
+      "before_mode": 420,
+      "installed_sha256": "5c13d63aa01cff8d6e31866c15541c72c09dd7a1a9238e9145eef5c187e2a94f"
+    },
+    {
+      "relative": "src/screens/BrandWorkspace.tsx",
+      "existed": true,
+      "before_sha256": "3daf9f1a699ecdae7b06d0a570ef4ed39ee1ce47ee7d7eb64250e4358cd888ed",
+      "before_mode": 420,
+      "installed_sha256": "1e9da5cc24d0516b5ae5e157ffe69a45dd833c469bf70ba356454b2e927a7bf3"
+    },
+    {
+      "relative": "src/screens/CreatorProfileEditor.tsx",
+      "existed": false,
+      "before_sha256": null,
+      "before_mode": 420,
+      "installed_sha256": "a818273358849690dd61453721b50625614d0e300039b6f342f4eee3aeb2d46b"
+    },
+    {
+      "relative": "src/screens/CreatorWorkspace.tsx",
+      "existed": true,
+      "before_sha256": "d4a2e2155ee8ad71110125743140be7f0420c2d3fb406695749f4d6177bebc15",
+      "before_mode": 420,
+      "installed_sha256": "3e7c8eb24e155e28218b996744e9dad7e3dc1a55db60986878633621f0b01908"
+    }
+  ]
+}
